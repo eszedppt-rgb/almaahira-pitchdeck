@@ -1,0 +1,84 @@
+/* Tambahan untuk isi Marketing Deck; dasar gaya tetap di v2.css. */
+.v-brand, .v-nav__brand .v-brand { background: none; padding: 0; }
+.v-brand img { height: auto; width: 200px; }
+.v-nav__brand .v-brand img { height: auto; width: clamp(176px, 19vw, 236px); }
+.v-brand--light img { height: auto; width: min(300px, 100%); }
+.v-hero__img img { object-position: 22% 50%; }
+
+.d-ekskul { display: grid; gap: 16px; }
+.d-ekskul__foto { overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; min-height: 220px; }
+.d-ekskul__foto img { width: 100%; height: 100%; object-fit: cover; }
+.d-ekskul__isi { display: grid; gap: 16px; }
+.d-ekskul__grup { padding: 24px; }
+.d-ekskul__grup ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.d-ekskul__grup .v-chip { font-size: 0.9rem; padding: 7px 13px; }
+.d-ekskul__grup .is-wajib { background: var(--gold-soft); border-color: var(--gold); }
+
+.d-globe { height: 100%; display: grid; place-items: center; background: var(--navy-2); color: var(--gold); }
+
+.d-tka { display: grid; gap: 16px; }
+.d-tka > .v-card { padding: clamp(22px, 2.6vw, 32px); }
+.d-tka__utama { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.d-tka__utama p { color: rgb(255 255 255 / 0.78); }
+.d-tka__utama .d-tka__47 { font-family: var(--font-head); font-weight: 600; font-size: clamp(7rem, 15vw, 11.5rem); line-height: 0.95; letter-spacing: -0.06em; color: var(--gold); margin-top: 14px; }
+.d-tka__utama ul { width: 100%; margin-top: auto; padding-top: 18px; }
+.d-tka__utama li { display: flex; justify-content: space-between; padding: 11px 0; border-top: 1px solid rgb(255 255 255 / 0.14); }
+.d-tka table { width: 100%; border-collapse: collapse; margin-top: 14px; font-variant-numeric: tabular-nums; }
+.d-tka th, .d-tka td { padding: 15px 0 15px 12px; border-top: 1px solid var(--line); text-align: right; font-weight: 400; white-space: nowrap; }
+.d-tka th:first-child { text-align: left; padding-left: 0; white-space: normal; }
+.d-tka tbody th { font-weight: 500; }
+.d-tka thead th { border: 0; font-size: 0.82rem; color: var(--muted); padding-bottom: 8px; }
+.d-tka td strong { color: var(--navy); font-weight: 600; }
+.d-sumber { font-size: 0.82rem; color: var(--muted); margin-top: 14px; }
+.d-tka__istimewa { display: grid; gap: 28px; }
+.d-tka__istimewa .v-dist__big { color: var(--navy); margin-bottom: 8px; }
+.d-tka__istimewa .v-text { margin-top: 10px; }
+.d-tka__istimewa ol { display: grid; column-gap: 40px; }
+.d-tka__istimewa li { display: grid; grid-template-columns: 10.5rem 1fr 2.4rem; align-items: center; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 0.93rem; }
+.d-tka__istimewa li strong { text-align: right; font-weight: 600; }
+
+.d-kelas { margin-top: auto; }
+.d-kelas li { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.d-kelas small { display: block; color: var(--muted); font-size: 0.82rem; }
+.d-kelas strong { font-weight: 600; }
+
+.d-biaya { display: grid; gap: 16px; }
+.d-biaya > .v-card { padding: clamp(22px, 2.6vw, 32px); }
+.d-biaya table { width: 100%; border-collapse: collapse; }
+.d-biaya caption { text-align: left; padding-bottom: 14px; }
+.d-biaya th, .d-biaya td { padding: 15px 0; border-top: 1px solid var(--line); vertical-align: top; text-align: left; font-weight: 500; }
+.d-biaya td { text-align: right; white-space: nowrap; padding-left: 16px; font-weight: 600; color: var(--navy); font-variant-numeric: tabular-nums; }
+.d-biaya small, .d-biaya em { display: block; font-size: 0.86rem; font-weight: 400; font-style: normal; color: var(--muted); max-width: 56ch; margin-top: 3px; }
+.d-biaya em { color: var(--ink-2); }
+.d-biaya__total { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; color: rgb(255 255 255 / 0.78); }
+.d-biaya__angka { font-family: var(--font-head); font-weight: 600; font-size: clamp(2.2rem, 3.6vw, 3rem); line-height: 1.05; letter-spacing: -0.04em; color: #fff; white-space: nowrap; }
+.d-biaya__potongan { color: var(--gold); }
+.d-biaya__total .v-btn { width: 100%; }
+.d-biaya__total .v-btn--gold { margin-top: auto; }
+.d-biaya__info ul { margin-top: 16px; }
+
+.d-bea { gap: 10px; min-height: 230px; }
+.d-bea svg { color: var(--gold-2); margin-bottom: 8px; }
+.d-bea__besar { font-family: var(--font-head); font-size: 2rem; font-weight: 600; letter-spacing: -0.035em; line-height: 1.15; color: var(--navy); }
+.d-bea__besar small { font: 400 1rem var(--font-text); letter-spacing: 0; opacity: 0.8; }
+.v-price--featured .d-bea__besar { color: #fff; }
+.v-price--featured.d-bea svg { color: var(--gold); }
+.d-bea__jadwal { margin-top: 32px; }
+
+@media (min-width: 900px) {
+  .d-ekskul { grid-template-columns: 5fr 7fr; }
+  .d-ekskul__foto { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+  .d-ekskul__foto img { min-height: 0; height: 100%; position: relative; }
+  .d-tka { grid-template-columns: 5fr 7fr; }
+  .d-tka__istimewa { grid-column: 1 / -1; grid-template-columns: 4fr 8fr; }
+  .d-tka__istimewa ol { grid-template-columns: 1fr 1fr; }
+  .d-biaya { grid-template-columns: 7fr 5fr; }
+}
+@media (max-width: 560px) {
+  .d-lebar { display: none; }
+  .d-tka th, .d-tka td { font-size: 0.88rem; padding-left: 6px; }
+  .d-tka__istimewa li { grid-template-columns: 8.4rem 1fr 2.2rem; }
+}
+.d-utuh { white-space: nowrap; }
+.v-alumni__stat .v-count, .v-float .v-count { text-align: left; min-width: 0 !important; }
+#alumni { overflow-x: clip; }
