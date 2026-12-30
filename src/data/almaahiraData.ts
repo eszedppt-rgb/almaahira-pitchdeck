@@ -398,8 +398,8 @@ export const BIAYA_KETENTUAN = [
 ];
 
 export const BEASISWA_JADWAL = [
-  { tanggal: '21 Maret 2027', acara: 'Pendaftaran online' },
-  { tanggal: '28 Maret 2027', acara: 'Pengumuman seleksi berkas' },
-  { tanggal: '4 April 2027', acara: 'Seleksi lisan' },
-  { tanggal: '11 April 2027', acara: 'Pengumuman penerima beasiswa' },
+  { tanggal: '1–15 Januari 2027', acara: 'Pendaftaran online' },
+  { tanggal: '17 Januari 2027', acara: 'Seleksi tulis dan psikotes' },
+  { tanggal: '7 Februari 2027', acara: 'Tes kesehatan' },
+  { tanggal: '21 Februari 2027', acara: 'Pengumuman penerima beasiswa' },
 ];
