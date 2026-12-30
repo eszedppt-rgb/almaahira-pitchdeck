@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, BadgeCheck, BookOpen, Menu, MessageCircle, Star, X } from 'lucide-react';
 import { FOTO } from '../assets/images';
@@ -237,6 +238,8 @@ export function Nav() {
         </div>
       </div>
 
+      {/* di luar header: animasi header membuat posisi fixed ikut terkurung setinggi header */}
+      {createPortal(
       <AnimatePresence>
         {open && (
           <motion.div
@@ -281,7 +284,9 @@ export function Nav() {
             </a>
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence>,
+        document.body,
+      )}
     </header>
   );
 }
